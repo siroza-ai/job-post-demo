@@ -46,7 +46,7 @@ test('memo max, full body max, passcode, rate, origin, and method are enforced',
 
 test('Gemini error uses the Japanese unavailable response; daily cap is enforced', async () => {
   const failed = await handleAssistRequest(request('extract', { memo: '失敗を試す' }), { GOOGLE_API_KEY: 'x' }, {
-    fetchImpl: async () => new Response('failure', { status: 500 }),
+    fetchImpl: async () => new Response('failure', { status: 500 }), retryDelayMs: 0,
   });
   assert.equal(failed.status, 503);
   assert.match((await failed.json()).message, /サンプル1〜3/);
@@ -68,4 +68,33 @@ test('OPTIONS preflight allows only configured origin', async () => {
     method: 'OPTIONS', headers: { origin: 'https://bad.test' },
   }), { ALLOWED_ORIGIN: 'https://good.test' });
   assert.equal(rejected.status, 403);
+});
+
+test('Gemini が混み合っている（503）ときは2回まで送り直し、使い切り（429）は送り直さない', async () => {
+  const ok = () => new Response(JSON.stringify({
+    candidates: [{ content: { parts: [{ text: JSON.stringify({ fields: {}, flags: {} }) }] } }],
+  }));
+  let calls = 0;
+  const recovered = await handleAssistRequest(request('extract', { memo: '混雑のあと成功' }), { GOOGLE_API_KEY: 'x' }, {
+    clientIp: 'retry-recover', retryDelayMs: 0,
+    fetchImpl: async () => (++calls < 3 ? new Response('busy', { status: 503 }) : ok()),
+  });
+  assert.equal(recovered.status, 200);
+  assert.equal(calls, 3);
+
+  calls = 0;
+  const busy = await handleAssistRequest(request('extract', { memo: 'ずっと混雑' }), { GOOGLE_API_KEY: 'x' }, {
+    clientIp: 'retry-busy', retryDelayMs: 0,
+    fetchImpl: async () => { calls += 1; return new Response('busy', { status: 503 }); },
+  });
+  assert.equal(busy.status, 503);
+  assert.equal(calls, 3);
+
+  calls = 0;
+  const quota = await handleAssistRequest(request('extract', { memo: '使い切り' }), { GOOGLE_API_KEY: 'x' }, {
+    clientIp: 'retry-quota', retryDelayMs: 0,
+    fetchImpl: async () => { calls += 1; return new Response('quota', { status: 429 }); },
+  });
+  assert.equal(quota.status, 503);
+  assert.equal(calls, 1);
 });
