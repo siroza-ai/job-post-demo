@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="仕事のメモから求人原稿の下書きを作るデモ（サンプル作品・架空のデータ）。足りない項目は質問で聞き、確かめる所に印を付けます。">
+    <meta name="theme-color" content="#1F3A5F">
+    <title>求人原稿アシスタント（デモ）</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="stylesheet" href="/fonts/fonts.css">
+    <link rel="stylesheet" href="/style.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <div class="top-inner">
+        <h1 class="brand"><svg class="logo-mark" width="34" height="34" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="4" y="3" width="46" height="54" rx="7" ry="7" fill="#1f3a5f"/><line x1="14" y1="16" x2="40" y2="16" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"/><line x1="14" y1="26" x2="40" y2="26" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"/><line x1="14" y1="36" x2="27" y2="36" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"/><polygon points="33 35 60 35 60 54 52 62 33 62 33 35" fill="#fff" stroke="#fff" stroke-linejoin="round" stroke-width="6"/><polygon points="33 35 60 35 60 54 52 62 33 62 33 35" fill="#f5c542"/><polygon points="60 54 52 54 52 62 60 54" fill="#d9a62b"/></svg><span>求人原稿アシスタント</span></h1>
+        <span class="sample-label">サンプル作品（架空のデータ）</span>
+      </div>
+    </header>
+    <main>
+      <nav class="steps" aria-label="作業の段階">
+        <button type="button" data-goto="1" aria-current="step"><span class="step-illust" aria-hidden="true"><svg width="40" height="40" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect x="6" y="7" width="19" height="26" rx="2.5" ry="2.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="11" y1="5" x2="11" y2="9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="20" y1="5" x2="20" y2="9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="10" y1="15" x2="21" y2="15" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="10" y1="20" x2="21" y2="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="10" y1="25" x2="16" y2="25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><polygon points="34 18 37 21 31 27 27 28 28 24 34 18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="28" y1="24" x2="31" y2="27" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></span><span class="step-number">1</span><span class="step-full">メモ</span><span class="step-short">メモ</span></button>
+        <button type="button" data-goto="2"><span class="step-illust" aria-hidden="true"><svg width="40" height="40" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect x="7" y="7" width="7" height="7" rx="1.5" ry="1.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><polyline points="8.8 10.6 10.3 12.1 12.6 9.2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="18" y1="10.5" x2="33" y2="10.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><rect x="7" y="17" width="7" height="7" rx="1.5" ry="1.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><polyline points="8.8 20.6 10.3 22.1 12.6 19.2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="18" y1="20.5" x2="30" y2="20.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><rect x="7" y="27" width="7" height="7" rx="1.5" ry="1.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="18" y1="30.5" x2="33" y2="30.5" fill="none" stroke="currentColor" stroke-dasharray="0 4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></span><span class="step-number">2</span><span class="step-full">足りない所</span><span class="step-short">足りない所</span></button>
+        <button type="button" data-goto="3"><span class="step-illust" aria-hidden="true"><svg width="40" height="40" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><polygon points="8 5 25 5 32 12 32 35 8 35 8 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><polyline points="25 5 25 12 32 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="13" y1="15" x2="27" y2="15" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="13" y1="20.5" x2="20" y2="20.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><line x1="13" y1="25" x2="20" y2="25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><rect x="23" y="18.25" width="4.5" height="4.5" fill="currentColor"/><line x1="13" y1="30.5" x2="25" y2="30.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></span><span class="step-number">3</span><span class="step-full">原稿を確かめる</span><span class="step-short">原稿</span></button>
+      </nav>
+
+      <section id="step-1" class="step-panel" aria-labelledby="title-1">
+        <h2 id="title-1">メモを、求人原稿に。</h2>
+        <p class="intro">仕事のメモを貼るだけ。足りない所は質問で聞き、確かめる所に印を付けます。</p>
+        <p class="sample-caption">架空のサンプルで試す</p>
+        <div class="sample-buttons" id="sample-buttons" aria-label="サンプルを選ぶ"></div>
+        <label class="field-label" for="memo">仕事のメモ <span>2,000字まで</span></label>
+        <textarea id="memo" rows="8" maxlength="2000" placeholder="決まっている仕事の内容や条件を、話し言葉で書いてください。"></textarea>
+        <p class="counter" id="counter" aria-live="polite">残り 2,000字</p>
+        <div id="passcode-wrap" hidden>
+          <label for="passcode">合言葉</label>
+          <input id="passcode" type="password" autocomplete="off">
+        </div>
+        <p class="notice" role="note">サンプル作品です。架空のデータで試してください。実在の会社名・個人情報は入れないでください。入れたメモは Google の AI（無料枠）に送られ、改善に使われることがあります。保存はしません。</p>
+        <div class="actions">
+          <button id="extract-button" class="primary" type="button">読み取る</button>
+          <button id="manual-button" type="button">AI を使わずに質問に答えて作る</button>
+        </div>
+        <p id="extract-status" class="status" aria-live="polite"></p>
+      </section>
+
+      <section id="step-2" class="step-panel" aria-labelledby="title-2" hidden>
+        <h2 id="title-2">足りない所</h2>
+        <div id="review-status" class="status" aria-live="polite"></div>
+        <div class="step-two-layout">
+          <div class="step-two-main">
+            <section class="missing-section" aria-labelledby="missing-title">
+          <div class="missing-head">
+            <h3 id="missing-title">足りない項目（0件）</h3>
+            <button id="fill-sample" type="button" hidden>サンプルの答えを入れる</button>
+          </div>
+          <div id="questions" class="questions"></div>
+          <div class="actions">
+            <button id="make-draft" class="primary" type="button">原稿を作る</button>
+            <button type="button" data-goto="1">メモに戻る</button>
+          </div>
+          <p id="draft-status" class="status" aria-live="polite"></p>
+            </section>
+            <div class="evidence-layout">
+              <div class="table-wrap">
+                <h3>読み取った項目</h3>
+                <div id="fields-table"></div>
+                <section class="optional-section" aria-labelledby="optional-title">
+                  <h3 id="optional-title">任意の項目（書くと原稿が伝わりやすくなります）</h3>
+                  <div id="optional-questions" class="questions"></div>
+                </section>
+              </div>
+            </div>
+          </div>
+          <details class="memo-details">
+            <summary>メモと元の文</summary>
+            <aside class="memo-preview">
+              <h3 class="memo-title">メモと元の文</h3>
+              <div id="memo-highlight" class="memo-text"></div>
+            </aside>
+          </details>
+        </div>
+      </section>
+
+      <section id="step-3" class="step-panel" aria-labelledby="title-3" hidden>
+        <h2 id="title-3">原稿を確かめる</h2>
+        <p id="draft-result-status" class="status" aria-live="polite"></p>
+        <div class="draft-layout">
+          <details class="mobile-checks"><summary id="checks-summary">確認ポイント 0件・確かめた 0件</summary><div class="mobile-check-list"></div></details>
+          <div class="draft-editor-column">
+            <h3>求人原稿（編集できます）</h3>
+            <div id="draft-editor"></div>
+          </div>
+          <aside class="review-column">
+            <h3>確認ポイント</h3><p id="checks-count" class="checks-count">全部で 0件・確かめた 0件</p>
+            <div id="checks" aria-live="polite"></div>
+            <div class="copy-box">
+              <button id="copy-button" class="primary" type="button" disabled>原稿をコピー</button>
+              <p id="copy-reason" class="copy-reason">確認項目を表示しています。</p>
+              <p id="copy-status" class="status" aria-live="polite"></p>
+            </div>
+          </aside>
+        </div>
+        <p class="disclaimer">
+          これは確かめる所の候補です。法律に合っているかを保証するものではありません。掲載先の求人サイトの決まりも確かめてください。参考：
+          <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/haken-shoukai/r0604anteisokukaisei1.html" target="_blank" rel="noopener noreferrer">厚生労働省の資料</a>（2026年12月14日に確認）
+        </p>
+        <p class="process-note">このデモの作り：AI がメモを読む → プログラムが足りない項目を決まった表で探す → AI が原稿を書く → プログラムが確かめる所を探す → 人が確かめる</p>
+        <div class="actions">
+          <button type="button" data-goto="2">足りない所に戻る</button>
+          <button id="copy-button-bottom" type="button" class="primary" disabled>原稿をコピー</button>
+        </div>
+      </section>
+    </main>
+    <footer>求人原稿アシスタント（デモ）</footer>
+  </body>
+</html>

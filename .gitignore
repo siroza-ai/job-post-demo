@@ -1,0 +1,9 @@
+.env*
+!.env.example
+.wrangler/
+node_modules/
+codex_log*
+Codex結果*
+指示書_*
+.DS_Store
+使い方.md

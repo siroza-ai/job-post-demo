@@ -1,0 +1,623 @@
+[
+  {
+    "id": "sample-1",
+    "name": "サンプル1 訪問介護（架空）",
+    "memo": "訪問介護ステーション そよみち（架空）で訪問介護スタッフを募集します。\n正社員で期間の定めなし。試用期間は3か月、条件変更なし。\n利用者の自宅を訪問し、食事・入浴・買い物などの生活を支援します。\n勤務地は東京都世田谷区です。\n勤務は9:00から18:00、休憩60分。残業なし。\n休日は週休2日、シフト制です。\n月給は230,000円から280,000円。\n雇用保険、労災保険、健康保険、厚生年金に加入します。",
+    "extract": {
+      "fields": {
+        "company_name": {
+          "value": "訪問介護ステーション そよみち（架空）",
+          "quote": "訪問介護ステーション そよみち（架空）",
+          "unclear": false
+        },
+        "job_title": {
+          "value": "訪問介護スタッフ",
+          "quote": "訪問介護スタッフ",
+          "unclear": false
+        },
+        "job_description": {
+          "value": "利用者の自宅を訪問し、食事・入浴・買い物などの生活を支援します。",
+          "quote": "利用者の自宅を訪問し、食事・入浴・買い物などの生活を支援します。",
+          "unclear": false
+        },
+        "job_change_scope": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "employment_type": {
+          "value": "正社員",
+          "quote": "正社員",
+          "unclear": false
+        },
+        "contract_period": {
+          "value": "期間の定めなし",
+          "quote": "期間の定めなし",
+          "unclear": false
+        },
+        "renewal_rule": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "probation": {
+          "value": "あり（3か月、条件変更なし）",
+          "quote": "試用期間は3か月、条件変更なし。",
+          "unclear": false
+        },
+        "workplace": {
+          "value": "東京都世田谷区",
+          "quote": "勤務地は東京都世田谷区です。",
+          "unclear": false
+        },
+        "workplace_change_scope": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "working_hours": {
+          "value": "9:00から18:00",
+          "quote": "勤務は9:00から18:00、休憩60分。残業なし。",
+          "unclear": false
+        },
+        "break_time": {
+          "value": "60分",
+          "quote": "勤務は9:00から18:00、休憩60分。残業なし。",
+          "unclear": false
+        },
+        "overtime": {
+          "value": "なし",
+          "quote": "勤務は9:00から18:00、休憩60分。残業なし。",
+          "unclear": false
+        },
+        "holidays": {
+          "value": "週休2日、シフト制",
+          "quote": "休日は週休2日、シフト制です。",
+          "unclear": false
+        },
+        "wage": {
+          "value": "月給230,000円から280,000円",
+          "quote": "月給は230,000円から280,000円。",
+          "unclear": false
+        },
+        "insurance": {
+          "value": [
+            "雇用保険",
+            "労災保険",
+            "健康保険",
+            "厚生年金"
+          ],
+          "quote": "雇用保険、労災保険、健康保険、厚生年金に加入します。",
+          "unclear": false
+        },
+        "smoking": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "qualifications": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "benefits": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "appeal": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "how_to_apply": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "fixed_overtime": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        }
+      },
+      "flags": {
+        "fixed_term": false,
+        "has_fixed_overtime": false
+      }
+    },
+    "answers": {
+      "job_change_scope": "変更なし",
+      "workplace_change_scope": "変更なし",
+      "smoking": "屋内禁煙"
+    },
+    "draft": {
+      "sections": [
+        {
+          "id": "section-1",
+          "heading": "職種名",
+          "body": "訪問介護スタッフ（正社員）"
+        },
+        {
+          "id": "section-2",
+          "heading": "ひとこと",
+          "body": "世田谷区で、利用者さんのご自宅を訪ねて暮らしを支える訪問介護スタッフを募集します。"
+        },
+        {
+          "id": "section-3",
+          "heading": "仕事の内容",
+          "body": "利用者さんのご自宅を訪問し、生活を支える仕事です。\n・食事の介助\n・入浴の介助\n・買い物などの生活の支援"
+        },
+        {
+          "id": "section-4",
+          "heading": "応募資格",
+          "body": ""
+        },
+        {
+          "id": "section-5",
+          "heading": "雇用の形・契約期間",
+          "body": "正社員（期間の定めなし）"
+        },
+        {
+          "id": "section-6",
+          "heading": "給与",
+          "body": "月給 230,000円〜280,000円"
+        },
+        {
+          "id": "section-7",
+          "heading": "勤務時間・休憩",
+          "body": "9:00〜18:00（休憩60分）／残業：なし"
+        },
+        {
+          "id": "section-8",
+          "heading": "休日",
+          "body": "週休2日（シフト制）"
+        },
+        {
+          "id": "section-9",
+          "heading": "勤務地",
+          "body": "東京都世田谷区"
+        },
+        {
+          "id": "section-10",
+          "heading": "待遇・福利厚生",
+          "body": "雇用保険・労災保険・健康保険・厚生年金"
+        },
+        {
+          "id": "section-11",
+          "heading": "職場のようす",
+          "body": ""
+        },
+        {
+          "id": "section-12",
+          "heading": "応募の方法",
+          "body": ""
+        },
+        {
+          "id": "section-13",
+          "heading": "募集する事業所",
+          "body": "訪問介護ステーション そよみち（架空）"
+        },
+        {
+          "id": "section-14",
+          "heading": "その他の条件",
+          "body": "試用期間：3か月（期間中の条件は同じ）\n仕事の内容の変更の範囲：変更なし\n就業場所の変更の範囲：変更なし\n受動喫煙を防ぐ措置：屋内禁煙"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sample-2",
+    "name": "サンプル2 内科クリニック（架空）",
+    "memo": "サンプル内科クリニック（架空）で看護師を募集。正社員、期間の定めなし。仕事の内容の変更はありません。就業場所は東京都杉並区から変更なし。屋内禁煙です。20代の女性看護師が活躍中、ママさん歓迎。みなし残業込みで月給28万円。業界トップクラスの給与です。外来診療の補助、採血、患者さんの案内。勤務地は東京都杉並区。9時から18時、休憩1時間。残業あり、月10時間くらい。休日は日曜と祝日、ほかシフト。",
+    "extract": {
+      "fields": {
+        "company_name": {
+          "value": "サンプル内科クリニック（架空）",
+          "quote": "サンプル内科クリニック（架空）",
+          "unclear": false
+        },
+        "job_title": {
+          "value": "看護師",
+          "quote": "看護師",
+          "unclear": false
+        },
+        "job_description": {
+          "value": "外来診療の補助、採血、患者さんの案内。",
+          "quote": "外来診療の補助、採血、患者さんの案内。",
+          "unclear": false
+        },
+        "job_change_scope": {
+          "value": "変更なし",
+          "quote": "仕事の内容の変更はありません。",
+          "unclear": false
+        },
+        "employment_type": {
+          "value": "正社員",
+          "quote": "正社員",
+          "unclear": false
+        },
+        "contract_period": {
+          "value": "期間の定めなし",
+          "quote": "期間の定めなし",
+          "unclear": false
+        },
+        "renewal_rule": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "probation": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "workplace": {
+          "value": "東京都杉並区",
+          "quote": "勤務地は東京都杉並区。",
+          "unclear": false
+        },
+        "workplace_change_scope": {
+          "value": "変更なし",
+          "quote": "就業場所は東京都杉並区から変更なし。",
+          "unclear": false
+        },
+        "working_hours": {
+          "value": "9時から18時",
+          "quote": "9時から18時、休憩1時間。",
+          "unclear": false
+        },
+        "break_time": {
+          "value": "1時間",
+          "quote": "9時から18時、休憩1時間。",
+          "unclear": false
+        },
+        "overtime": {
+          "value": "あり（月10時間くらい）",
+          "quote": "残業あり、月10時間くらい。",
+          "unclear": false
+        },
+        "holidays": {
+          "value": "日曜と祝日、ほかシフト",
+          "quote": "休日は日曜と祝日、ほかシフト。",
+          "unclear": false
+        },
+        "wage": {
+          "value": "みなし残業込みで月給28万円",
+          "quote": "みなし残業込みで月給28万円。",
+          "unclear": false
+        },
+        "insurance": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "smoking": {
+          "value": "屋内禁煙",
+          "quote": "屋内禁煙です。",
+          "unclear": false
+        },
+        "qualifications": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "benefits": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "appeal": {
+          "value": "20代の女性看護師が活躍中。ママさん歓迎です。",
+          "quote": "20代の女性看護師が活躍中、ママさん歓迎。",
+          "unclear": false
+        },
+        "how_to_apply": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "fixed_overtime": {
+          "value": "みなし残業込みで月給28万円",
+          "quote": "みなし残業込みで月給28万円",
+          "unclear": false
+        }
+      },
+      "flags": {
+        "fixed_term": false,
+        "has_fixed_overtime": true
+      }
+    },
+    "answers": {
+      "probation": "なし",
+      "insurance": [
+        "健康保険",
+        "厚生年金"
+      ],
+      "qualifications": "看護師の免許をお持ちの方。ブランクのある方もご相談ください。",
+      "how_to_apply": "お電話か応募フォームからご応募ください。"
+    },
+    "draft": {
+      "sections": [
+        {
+          "id": "section-1",
+          "heading": "職種名",
+          "body": "看護師（正社員）"
+        },
+        {
+          "id": "section-2",
+          "heading": "ひとこと",
+          "body": "外来の診療を支える看護師を募集します。"
+        },
+        {
+          "id": "section-3",
+          "heading": "仕事の内容",
+          "body": "外来診療の補助、採血、患者さんの案内を担当します。"
+        },
+        {
+          "id": "section-4",
+          "heading": "応募資格",
+          "body": "看護師の免許をお持ちの方。ブランクのある方もご相談ください。"
+        },
+        {
+          "id": "section-5",
+          "heading": "雇用の形・契約期間",
+          "body": "正社員（期間の定めなし）"
+        },
+        {
+          "id": "section-6",
+          "heading": "給与",
+          "body": "月給28万円（みなし残業代を含む）。業界トップクラスの給与です。"
+        },
+        {
+          "id": "section-7",
+          "heading": "勤務時間・休憩",
+          "body": "9:00〜18:00（休憩1時間）／残業：月10時間くらい"
+        },
+        {
+          "id": "section-8",
+          "heading": "休日",
+          "body": "日曜・祝日、ほかシフト制"
+        },
+        {
+          "id": "section-9",
+          "heading": "勤務地",
+          "body": "東京都杉並区"
+        },
+        {
+          "id": "section-10",
+          "heading": "待遇・福利厚生",
+          "body": "健康保険・厚生年金"
+        },
+        {
+          "id": "section-11",
+          "heading": "職場のようす",
+          "body": "20代の女性看護師が活躍中。ママさん歓迎です。"
+        },
+        {
+          "id": "section-12",
+          "heading": "応募の方法",
+          "body": "お電話か応募フォームからご応募ください。"
+        },
+        {
+          "id": "section-13",
+          "heading": "募集する事業所",
+          "body": "サンプル内科クリニック（架空）"
+        },
+        {
+          "id": "section-14",
+          "heading": "その他の条件",
+          "body": "試用期間：なし\n仕事の内容の変更の範囲：変更なし\n就業場所の変更の範囲：変更なし\n受動喫煙を防ぐ措置：屋内禁煙"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sample-3",
+    "name": "サンプル3 食堂（架空）",
+    "memo": "サンプル食堂（架空）でホールスタッフ募集です。パートで、契約は6か月。更新はあります。仕事内容は注文を聞いたり料理を運んだり、片付けたり。勤務地は神奈川県川崎市。10時から15時で休憩なし。週3日から、土日入れる人だと助かります。時給は1,150円から。試用期間なし。交通費や昇給の話はまだ決めていません。",
+    "extract": {
+      "fields": {
+        "company_name": {
+          "value": "サンプル食堂（架空）",
+          "quote": "サンプル食堂（架空）",
+          "unclear": false
+        },
+        "job_title": {
+          "value": "ホールスタッフ",
+          "quote": "ホールスタッフ",
+          "unclear": false
+        },
+        "job_description": {
+          "value": "注文を聞いたり料理を運んだり、片付けたり。",
+          "quote": "仕事内容は注文を聞いたり料理を運んだり、片付けたり。",
+          "unclear": false
+        },
+        "job_change_scope": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "employment_type": {
+          "value": "パート・アルバイト",
+          "quote": "パート",
+          "unclear": false
+        },
+        "contract_period": {
+          "value": "期間の定めあり（6か月）",
+          "quote": "契約は6か月。",
+          "unclear": false
+        },
+        "renewal_rule": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "probation": {
+          "value": "なし",
+          "quote": "試用期間なし。",
+          "unclear": false
+        },
+        "workplace": {
+          "value": "神奈川県川崎市",
+          "quote": "勤務地は神奈川県川崎市。",
+          "unclear": false
+        },
+        "workplace_change_scope": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "working_hours": {
+          "value": "10時から15時",
+          "quote": "10時から15時で休憩なし。",
+          "unclear": false
+        },
+        "break_time": {
+          "value": "休憩なし",
+          "quote": "10時から15時で休憩なし。",
+          "unclear": false
+        },
+        "overtime": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "holidays": {
+          "value": "週3日から、シフト制",
+          "quote": "週3日から、土日入れる人だと助かります。",
+          "unclear": false
+        },
+        "wage": {
+          "value": "時給1,150円から",
+          "quote": "時給は1,150円から。",
+          "unclear": false
+        },
+        "insurance": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "smoking": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "qualifications": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "benefits": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "appeal": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "how_to_apply": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        },
+        "fixed_overtime": {
+          "value": null,
+          "quote": null,
+          "unclear": false
+        }
+      },
+      "flags": {
+        "fixed_term": true,
+        "has_fixed_overtime": false
+      }
+    },
+    "answers": {
+      "job_change_scope": "変更なし",
+      "workplace_change_scope": "変更なし",
+      "smoking": "屋内禁煙",
+      "renewal_rule": "更新あり。勤務状況で判断。更新上限なし",
+      "overtime": "なし",
+      "insurance": [
+        "雇用保険",
+        "労災保険"
+      ]
+    },
+    "draft": {
+      "sections": [
+        {
+          "id": "section-1",
+          "heading": "職種名",
+          "body": "ホールスタッフ（パート・アルバイト）"
+        },
+        {
+          "id": "section-2",
+          "heading": "ひとこと",
+          "body": "サンプル食堂で、ホールスタッフを募集します。週3日から勤務でき、土日に入れる方は歓迎です。"
+        },
+        {
+          "id": "section-3",
+          "heading": "仕事の内容",
+          "body": "注文を聞き、料理を運び、片付けをする仕事です。"
+        },
+        {
+          "id": "section-4",
+          "heading": "応募資格",
+          "body": ""
+        },
+        {
+          "id": "section-5",
+          "heading": "雇用の形・契約期間",
+          "body": "パート・アルバイト（期間の定めあり：6か月）\n契約更新あり。勤務状況で判断し、更新上限はありません。"
+        },
+        {
+          "id": "section-6",
+          "heading": "給与",
+          "body": "時給1,150円から"
+        },
+        {
+          "id": "section-7",
+          "heading": "勤務時間・休憩",
+          "body": "10:00〜15:00（休憩なし）／残業：なし"
+        },
+        {
+          "id": "section-8",
+          "heading": "休日",
+          "body": "週3日から勤務可（シフト制）"
+        },
+        {
+          "id": "section-9",
+          "heading": "勤務地",
+          "body": "神奈川県川崎市"
+        },
+        {
+          "id": "section-10",
+          "heading": "待遇・福利厚生",
+          "body": "昇給あり\n交通費支給\n雇用保険・労災保険"
+        },
+        {
+          "id": "section-11",
+          "heading": "職場のようす",
+          "body": "週4日から相談できます。"
+        },
+        {
+          "id": "section-12",
+          "heading": "応募の方法",
+          "body": ""
+        },
+        {
+          "id": "section-13",
+          "heading": "募集する事業所",
+          "body": "サンプル食堂（架空）"
+        },
+        {
+          "id": "section-14",
+          "heading": "その他の条件",
+          "body": "試用期間：なし\n仕事の内容の変更の範囲：変更なし\n就業場所の変更の範囲：変更なし\n受動喫煙を防ぐ措置：屋内禁煙"
+        }
+      ]
+    }
+  }
+]

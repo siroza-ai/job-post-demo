@@ -1,0 +1,963 @@
+:root {
+  color-scheme: light;
+  --bg: #faf8f3;
+  --paper: #ffffff;
+  --navy: #1f3a5f;
+  --navy-dark: #172c48;
+  --navy-soft: #e9eef4;
+  --ink: #3a4652;
+  --muted: #5b6670;
+  --note: #f5c542;
+  --note-soft: #fff3c4;
+  --alert: #b42318;
+  --line: #e3ded2;
+  --control: #7d8792;
+  font-family: "BIZ UDPGothic", sans-serif;
+  font-size: 16px;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.top {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.top-inner,
+main,
+footer {
+  width: min(1120px, 100% - 48px);
+  margin-inline: auto;
+}
+.top-inner {
+  min-height: 72px;
+  padding: 16px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+h1,
+h2,
+h3,
+.steps button,
+.step-number,
+.check-number {
+  font-family: "Zen Maru Gothic", "BIZ UDPGothic", sans-serif;
+}
+h1 {
+  margin: 0;
+  color: var(--navy);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+/* ロゴ：紙と付せんの印（Illustrator・03_デザイン/2026-12-17_ロゴとファビコン.ai）＋道具の名前 */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-mark {
+  flex: none;
+  display: block;
+}
+.sample-label {
+  padding: 2px 8px;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+main {
+  padding: 24px 0 48px;
+}
+.notice {
+  margin: 16px 0;
+  padding: 8px 12px;
+  border: 0;
+  border-left: 2px solid var(--control);
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 0 40px;
+  border-bottom: 1px solid var(--line);
+}
+.steps button {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 18px;
+  font-weight: 500;
+}
+.steps button[aria-current="step"] {
+  color: #fff;
+  background: var(--navy);
+}
+.steps button:disabled {
+  opacity: 1;
+  cursor: default;
+}
+.step-number {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 16px;
+}
+.steps button[aria-current="step"] .step-number {
+  background: #fff;
+  color: var(--navy);
+}
+.step-illust {
+  display: inline-flex;
+  flex: none;
+  width: 40px;
+  height: 40px;
+}
+.step-illust svg {
+  width: 100%;
+  height: 100%;
+}
+.step-short {
+  display: none;
+}
+.step-panel {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  box-shadow: 0 1px 2px #1f29330f;
+}
+#step-1 {
+  width: min(720px, 100%);
+  margin-inline: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.step-panel h2 {
+  margin: 0 0 16px;
+  color: var(--navy);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+#step-1 h2 {
+  margin-bottom: 8px;
+  font-size: 40px;
+  white-space: nowrap;
+}
+.intro {
+  margin: 0 0 24px;
+  color: var(--muted);
+}
+.sample-caption {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.step-panel h3 {
+  margin: 0 0 16px;
+  color: var(--navy);
+  font-size: 20px;
+  font-weight: 700;
+}
+.sample-buttons,
+.actions,
+.missing-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+.sample-buttons {
+  margin-bottom: 24px;
+}
+.sample-buttons button {
+  min-height: 40px;
+  border-radius: 999px;
+}
+.field-label,
+label {
+  display: block;
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+.field-label span {
+  margin-left: 8px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+textarea,
+input,
+select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.8;
+}
+#memo {
+  min-height: 280px;
+  font-size: 17px;
+}
+.counter {
+  margin: 8px 0 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+button {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--navy);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover:not(:disabled) {
+  background: var(--navy-soft);
+}
+button.primary {
+  min-height: 48px;
+  border-color: var(--navy);
+  background: var(--navy);
+  color: #fff;
+}
+button.primary:hover:not(:disabled) {
+  background: var(--navy-dark);
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+:where(button, a, input, textarea, select, [tabindex]):focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+}
+.status {
+  min-height: 1.5em;
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.spinner {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  border: 2px solid var(--navy-soft);
+  border-top-color: var(--navy);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+[hidden] {
+  display: none !important;
+}
+.missing-section {
+  margin: 0 0 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.missing-head {
+  justify-content: space-between;
+}
+.missing-head h3 {
+  margin: 0;
+}
+.questions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+.question-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+}
+.question-card label span {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+.question-card .hint {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.question-card .field-control {
+  display: block;
+}
+.question-card input[type="text"],
+.question-card textarea {
+  margin-top: 8px;
+}
+.optional-section {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.optional-section h3 {
+  margin-bottom: 8px;
+}
+.evidence-layout,
+.draft-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.field-row {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.8fr) minmax(200px, 1.2fr);
+  gap: 8px;
+  align-items: start;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.field-row label {
+  margin: 8px 0 0;
+}
+.field-value,
+.field-control {
+  min-width: 0;
+}
+.field-control {
+  display: block;
+}
+.field-control.has-choice {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.field-meta {
+  grid-column: 1/-1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+.quote-button {
+  min-height: 36px;
+  text-align: left;
+  font-weight: 400;
+}
+.state-tag {
+  color: var(--muted);
+}
+.state-tag.warn {
+  color: var(--alert);
+  font-weight: 700;
+}
+.memo-preview {
+  position: sticky;
+  top: 16px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+}
+.memo-text {
+  max-height: min(70vh, 620px);
+  overflow: auto;
+  white-space: pre-wrap;
+}
+.memo-highlight {
+  background: var(--note-soft);
+  box-shadow: inset 0 -2px 0 var(--note);
+}
+.option-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.option-list label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-weight: 400;
+}
+.option-list input {
+  width: auto;
+}
+.draft-editor-column {
+  grid-column: 1;
+  grid-row: 1;
+}
+.review-column {
+  position: sticky;
+  top: 16px;
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+}
+.section-editor {
+  margin: 0;
+  padding: 16px 0 24px;
+  border: 0;
+  border-radius: 0;
+}
+.section-editor label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  color: var(--navy);
+  font-family: "Zen Maru Gothic", "BIZ UDPGothic", sans-serif;
+  font-weight: 700;
+}
+.section-editor textarea {
+  display: block;
+  min-height: 3.2em;
+  overflow: hidden;
+  resize: none;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--control);
+  border-radius: 0;
+  background: transparent;
+  font-size: 17px;
+  line-height: 1.8;
+}
+.check-list {
+  display: grid;
+  gap: 16px;
+}
+.check-item {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--note);
+  border-radius: 2px;
+  background: var(--paper);
+}
+.check-item.error {
+  border-left-color: var(--alert);
+  background: var(--paper);
+}
+.badge,
+.check-number {
+  display: inline-grid;
+  place-items: center;
+  min-width: 28px;
+  height: 28px;
+  margin-right: 8px;
+  padding: 0 4px;
+  border: 1px solid var(--note);
+  border-radius: 2px;
+  background: var(--note);
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 700;
+}
+.check-item.error .badge {
+  border-color: var(--alert);
+  background: #fff;
+  color: var(--alert);
+}
+.check-message {
+  font-weight: 700;
+}
+.check-jump {
+  min-height: 36px;
+  margin-left: 8px;
+  padding: 4px 10px;
+  font-size: 14px;
+}
+.check-item p {
+  margin: 8px 0;
+}
+.check-item .check-locations {
+  color: var(--muted);
+  font-size: 14px;
+}
+.check-item label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 0;
+  font-weight: 500;
+}
+.check-item label input {
+  width: auto;
+}
+.copy-box {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.copy-reason,
+.disclaimer,
+.process-note,
+footer {
+  color: var(--muted);
+  font-size: 14px;
+}
+.disclaimer {
+  margin: 24px 0 8px;
+}
+.disclaimer a {
+  color: var(--navy);
+}
+.process-note {
+  margin: 8px 0;
+}
+footer {
+  padding: 0 0 32px;
+}
+@media (max-width: 720px) {
+  .top-inner,
+  main,
+  footer {
+    width: calc(100% - 32px);
+  }
+  .top-inner {
+    min-height: 64px;
+    padding: 12px 0;
+  }
+  .sample-label {
+    font-size: 14px;
+  }
+  .logo-mark {
+    width: 30px;
+    height: 30px;
+  }
+  .brand {
+    gap: 8px;
+  }
+  main {
+    padding-top: 16px;
+  }
+  .steps {
+    margin-bottom: 24px;
+  }
+  .steps button {
+    min-height: 56px;
+    gap: 6px;
+    font-size: 18px;
+  }
+  .step-full {
+    display: none;
+  }
+  .step-short {
+    display: inline;
+  }
+  .step-illust {
+    display: none;
+  }
+  .step-number {
+    width: 28px;
+    height: 28px;
+  }
+  #step-1 h2 {
+    font-size: 32px;
+  }
+  .step-panel {
+    padding: 16px;
+  }
+  #step-1 {
+    padding: 0;
+  }
+  #memo {
+    min-height: 220px;
+  }
+  .sample-buttons {
+    gap: 8px;
+  }
+  .sample-buttons button {
+    flex: 0 0 auto;
+  }
+  .evidence-layout,
+  .draft-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .memo-preview {
+    position: static;
+  }
+  .field-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  .field-meta {
+    grid-column: auto;
+  }
+  .field-control.has-choice {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .draft-editor-column {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .review-column {
+    position: static;
+    grid-column: 1;
+    grid-row: 1;
+    max-height: none;
+    overflow: visible;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+/* 2画面の主作業とメモを分ける */
+.step-two-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.step-two-main {
+  min-width: 0;
+}
+.evidence-layout {
+  display: block;
+}
+.memo-details {
+  position: sticky;
+  top: 16px;
+}
+.memo-details > summary,
+.mobile-checks > summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.memo-details .memo-preview {
+  margin-top: 12px;
+}
+
+/* 原稿を1枚の紙として見せる */
+.draft-editor-column {
+  padding: 40px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+}
+.draft-editor-column > h3 {
+  margin-bottom: 24px;
+}
+.section-editor {
+  padding: 16px 0 24px;
+}
+.section-editor:first-child {
+  padding-top: 0;
+}
+.draft-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: "Zen Maru Gothic", "BIZ UDPGothic", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+.section-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.draft-heading .check-number {
+  min-width: 28px;
+  height: 28px;
+  margin: 0;
+  padding: 0 4px;
+}
+/* 付せん（Illustrator で描いた 03_デザイン/2026-12-17_挿絵と付せん.ai）。右下の角を折った形なので、地の色は付けない */
+.check-number:not(.missing-number),
+button.check-number:not(.missing-number):hover:not(:disabled) {
+  border-color: transparent;
+  background: transparent url(/fusen.svg) center / 100% 100% no-repeat;
+  padding: 0 6px 0 4px;
+}
+button.check-number:not(.missing-number):hover:not(:disabled) {
+  filter: brightness(0.95);
+}
+.check-number.missing-number {
+  border-color: var(--alert);
+  background: var(--paper);
+  color: var(--alert);
+}
+.missing-label {
+  padding: 0 6px;
+  border: 1px solid var(--alert);
+  border-radius: 2px;
+  color: var(--alert);
+  font-size: 14px;
+}
+.section-editor.missing {
+  padding-left: 12px;
+  border-left: 4px solid var(--alert);
+}
+.draft-input-wrap {
+  position: relative;
+}
+.draft-input-wrap textarea,
+.draft-marks {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--control);
+  border-radius: 0;
+  font-family: "BIZ UDPGothic", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: normal;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  tab-size: 2;
+  padding-bottom: 8px;
+}
+.draft-input-wrap textarea {
+  position: relative;
+  z-index: 1;
+  display: block;
+  min-height: calc(1.8em + 9px);
+  overflow: hidden;
+  resize: none;
+  background: transparent;
+  color: var(--ink);
+  caret-color: var(--ink);
+}
+.draft-input-wrap textarea:focus-visible {
+  border: 1px solid var(--navy);
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+}
+.draft-marks {
+  position: absolute;
+  inset: 0 0 1px;
+  z-index: 0;
+  overflow: hidden;
+  color: transparent;
+  pointer-events: none;
+}
+.draft-marks mark {
+  background: transparent;
+  box-shadow: inset 0 -0.35em 0 var(--note);
+  color: transparent;
+}
+.checks-count {
+  margin: -8px 0 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.check-item {
+  background: var(--paper);
+}
+.check-item.acknowledged {
+  border-left-color: var(--control);
+}
+.check-item.highlighted {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+.check-top,
+.check-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.check-number {
+  flex: none;
+}
+.check-location {
+  color: var(--muted);
+}
+.badge {
+  min-width: 0;
+  background: var(--paper);
+}
+.check-reason-label {
+  margin-bottom: 0 !important;
+  font-size: 14px;
+  font-weight: 700;
+}
+.check-message,
+.check-suggestion {
+  margin-top: 0 !important;
+}
+.check-actions {
+  justify-content: space-between;
+}
+.check-actions label {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.check-actions input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--navy);
+}
+.mobile-checks {
+  display: none;
+}
+.inline-check {
+  margin-top: 12px;
+}
+@media (max-width: 720px) {
+  .step-two-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .memo-details {
+    position: static;
+  }
+  .draft-editor-column {
+    padding: 16px;
+  }
+  .mobile-checks {
+    display: block;
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .mobile-checks .check-list {
+    margin-top: 12px;
+  }
+  .review-column {
+    display: none;
+  }
+}
+.question-card.required-missing {
+  border-left: 4px solid var(--alert);
+}
+
+/* 見出しのかなの間を詰める（Zen Maru Gothic の字の幅に合わせる） */
+h1,
+h2,
+h3,
+.steps button,
+.draft-heading,
+summary {
+  font-feature-settings: "palt";
+}
+
+/* 3の画面：PC は確認ポイントの一覧を動かしても「原稿をコピー」を下に残す */
+@media (min-width: 721px) {
+  .review-column .copy-box {
+    position: sticky;
+    bottom: 0;
+    margin-top: 16px;
+    padding-bottom: 8px;
+    background: var(--paper);
+  }
+}
+
+/* 2の画面：PC はメモを右の列にいつも出し、たたむ所は見せない */
+@media (min-width: 721px) {
+  .memo-details > summary {
+    display: none;
+  }
+  .memo-details .memo-preview {
+    margin-top: 0;
+  }
+}
+
+/* スマホ：質問 → メモ（たたむ）→ 読み取った項目 の順に並べる */
+@media (max-width: 720px) {
+  .step-two-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .step-two-main {
+    display: contents;
+  }
+  .missing-section {
+    order: 1;
+    margin: 0;
+  }
+  .memo-details {
+    order: 2;
+  }
+  .evidence-layout {
+    order: 3;
+  }
+  .memo-title {
+    display: none;
+  }
+  .steps button {
+    min-height: 56px;
+    gap: 6px;
+    padding: 0 4px;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+  .step-number {
+    width: 24px;
+    height: 24px;
+    font-size: 14px;
+  }
+  .sample-label {
+    font-size: 14px;
+  }
+}
